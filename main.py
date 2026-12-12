@@ -1,3 +1,8 @@
+"""Copy the image rendered at build time to the grader's output directory.
+
+The grader entrypoint is copy-only so its run cannot fail on rendering libraries.
+"""
+
 from pathlib import Path
 import shutil
 
